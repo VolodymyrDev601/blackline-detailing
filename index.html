@@ -12,14 +12,17 @@
     <div class="logo">BLACKLINE</div>
 <button id="mobile-menu" aria-label="Меню">☰</button>
     <nav>
-       <details>
+      <details>
     <summary>Наши услуги</summary>
     <a href="#" data-service="polishing">Полировка кузова</a>
     <a href="#" data-service="cleaning">Химчистка салона</a>
     <a href="#" data-service="ceramic">Керамическое покрытие</a>
     <a href="#" data-service="film">Защитная плёнка</a>
+    <a href="#" data-service="headlights">Восстановление фар</a>
+    <a href="#" data-service="wheels">Восстановление дисков</a>
 </details>
-
+<a href="#" id="open-price">Прайс</a>
+<a href="#" id="open-portfolio">Наши работы</a>
         <a href="#" id="open-about">О нас</a>
         <a href="#" id="open-contacts">Контакты</a>
         <a href="#">Запись</a>
@@ -32,9 +35,25 @@
 </details>
 </header>
     <!-- Сюда добавим меню -->
-    <h1>BlackLine Detailing</h1>
-    <p>Премиальный уход за вашим автомобилем</p>
-    <button>Записаться на детейлинг</button> 
+   <main id="hero-section">
+
+    <div class="hero-content">
+
+        <h1>BlackLine Detailing</h1>
+
+        <p>Премиальный уход за вашим автомобилем</p>
+
+        <button id="hero-book">
+            Записаться на детейлинг
+        </button>
+
+    </div>
+
+    <a href="#site-footer" class="scroll-down">
+        <span>↓</span>
+    </a>
+
+</main>
     <dialog id="service-modal">
     <button id="close-modal">×</button>
 
@@ -74,6 +93,8 @@
             <option>Химчистка салона</option>
             <option>Керамическое покрытие</option>
             <option>Защитная плёнка</option>
+            <option>Восстановление фар</option>
+<option>Восстановление дисков</option>
         </select>
 
         <label>Дата записи</label>
@@ -137,6 +158,220 @@
 
     <p class="about-notice">Все услуги, цены и контакты являются демонстрационными. Реальные заявки не принимаются.</p>
 </dialog>
+<dialog id="portfolio-modal">
+    <button id="close-portfolio">×</button>
+
+    <span class="about-tag">BLACKLINE DETAILING</span>
+
+    <h2>Наши работы</h2>
+
+    <p>Результат, который виден в каждой детали.</p>
+
+    <div class="portfolio-tabs">
+        <button data-work="polishing" class="active">Полировка кузова</button>
+        <button data-work="cleaning">Химчистка салона</button>
+        <button data-work="headlights">Восстановление фар</button>
+        <button data-work="wheels">Очистка дисков</button>
+    </div>
+
+    <div class="before-after">
+        <img src="before.jpg" alt="До обработки" id="before-image">
+        <img src="after.jpg" alt="После обработки" id="after-image">
+
+        <span class="before-label">До</span>
+        <span class="after-label">После</span>
+
+        <input type="range" id="comparison-slider"
+               min="0" max="100" value="50"
+               aria-label="Сравнение до и после">
+    </div>
+
+    <h3 id="portfolio-title">Восстановление блеска кузова</h3>
+
+    <p class="about-notice" id="portfolio-description">
+        Демонстрационный пример. Здесь могут быть представлены реальные результаты работ вашей компании.
+    </p>
+</dialog>
+<button id="open-faq" type="button">
+    <span class="faq-icon">?</span>
+    <strong id="faq-button-text">Частые вопросы</strong>
+</button>
+
+<dialog id="faq-section">
+    <button id="close-faq">×</button>
+
+    <div class="faq-container">
+
+        <span class="faq-tag">BLACKLINE DETAILING</span>
+
+        <h2 id="faq-title">Часто задаваемые вопросы</h2>
+
+        <p id="faq-subtitle">
+            Всё, что необходимо знать перед посещением студии.
+        </p>
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>Сколько времени занимает детейлинг?</summary>
+                <p>
+                    В зависимости от выбранной услуги обработка
+                    автомобиля может занимать от нескольких
+                    часов до нескольких дней.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Как рассчитывается стоимость услуг?</summary>
+                <p>
+                    Стоимость зависит от класса автомобиля,
+                    его состояния и выбранных услуг.
+                    Предварительную сумму можно рассчитать
+                    в нашем калькуляторе.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Как долго держится керамическое покрытие?</summary>
+                <p>
+                    Срок службы покрытия зависит от используемого
+                    состава, условий эксплуатации и ухода
+                    за автомобилем.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Нужно ли записываться заранее?</summary>
+                <p>
+                    Предварительная запись позволяет подобрать
+                    удобное время и подготовить автомобиль
+                    к выбранным процедурам.
+                </p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Какие материалы вы используете?</summary>
+                <p>
+                    Здесь будет представлена информация
+                    о профессиональных материалах и составах,
+                    используемых вашей студией детейлинга.
+                </p>
+            </details>
+
+        </div>
+
+    </div>
+
+</dialog>
+<dialog id="price-modal">
+    <button id="close-price">×</button>
+
+    <span class="about-tag">BLACKLINE DETAILING</span>
+
+    <h2>Калькулятор стоимости</h2>
+    <p>Выберите класс вашего автомобиля</p>
+
+    <div class="car-classes">
+
+        <button class="car-class active" data-class="1">
+            <img src="class-1.png" alt="Хэтчбек">
+            <strong>I класс</strong>
+            <span>Компактные автомобили</span>
+        </button>
+
+        <button class="car-class" data-class="2">
+            <img src="class-2.png" alt="Седан">
+            <strong>II класс</strong>
+            <span>Седаны и универсалы</span>
+        </button>
+
+        <button class="car-class" data-class="3">
+            <img src="class-3.png" alt="Внедорожник">
+            <strong>III класс</strong>
+            <span>Кроссоверы и SUV</span>
+        </button>
+
+    </div>
+
+    <h3>Выберите услуги</h3>
+
+    <div id="price-services"></div>
+
+    <div class="price-total">
+        <span>Предварительная стоимость</span>
+        <strong id="total-price">0 ₴</strong>
+    </div>
+
+    <button id="price-book">
+        Записаться на детейлинг
+    </button>
+
+    <p class="price-note">
+    <strong>Демонстрационный прайс.</strong>
+    Здесь будут размещены актуальные цены вашей
+    студии детейлинга. Стоимость услуг и категории
+    автомобилей настраиваются индивидуально
+    под ваш бизнес.
+</p>
+</dialog>
+<footer id="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>BLACKLINE</h2>
+            <span>DETAILING</span>
+            <p>Премиальный уход за автомобилем.
+                Совершенство в каждой детали.</p>
+        </div>
+
+        <div class="footer-navigation">
+            <h3>Навигация</h3>
+
+            <a href="#" data-footer="services">Наши услуги</a>
+            <a href="#" data-footer="price">Калькулятор стоимости</a>
+            <a href="#" data-footer="portfolio">Наши работы</a>
+            <a href="#" data-footer="about">О компании</a>
+            <a href="#" data-footer="faq">Частые вопросы</a>
+        </div>
+
+        <div class="footer-contacts">
+            <h3>Контакты</h3>
+
+            <p>Ваш адрес</p>
+            <p>Ваш номер телефона</p>
+            <p>Ваша электронная почта</p>
+            <p>Ваш график работы</p>
+        </div>
+
+        <div class="footer-social">
+            <h3>Социальные сети</h3>
+
+            <div class="social-links">
+                <span>Instagram</span>
+                <span>Telegram</span>
+                <span>Facebook</span>
+                <span>TikTok</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-notice">
+        <strong>Ваш бизнес. Ваш стиль.</strong>
+
+        <p>Все контактные данные, социальные сети,
+            услуги и цены индивидуально настраиваются
+            под вашу студию детейлинга.</p>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 BLACKLINE DETAILING</span>
+        <strong>DESIGNED & DEVELOPED BY VOLODYMYR</strong>
+    </div>
+
+</footer>
     <script src="script.js"></script>
 </body>
 </html>
+
