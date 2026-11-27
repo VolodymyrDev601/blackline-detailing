@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap');
 body {
     background-color: #111111;
     color: white;
@@ -657,4 +658,84 @@ body > button {
             transform: translateY(0);
         }
     }
+}
+@media (min-width: 769px) {
+
+    .navbar {
+        height: 85px;
+        padding: 0 5%;
+        overflow: visible;
+    }
+
+    .navbar nav > details {
+        position: relative;
+        height: 24px;
+        align-self: center;
+    }
+
+    .navbar nav > details[open] > a {
+        position: absolute;
+        left: 0;
+        width: 270px;
+        height: 50px;
+        box-sizing: border-box;
+        padding: 15px 20px;
+        background: #151515;
+        border: 1px solid #333;
+        color: #eeeeee;
+        font-size: 15px;
+        z-index: 1001;
+    }
+
+    .navbar nav > details > a:nth-of-type(1) {
+        top: 40px;
+        border-radius: 12px 12px 0 0;
+    }
+
+    .navbar nav > details > a:nth-of-type(2) {
+        top: 90px;
+    }
+
+    .navbar nav > details > a:nth-of-type(3) {
+        top: 140px;
+    }
+
+    .navbar nav > details > a:nth-of-type(4) {
+        top: 190px;
+        border-radius: 0 0 12px 12px;
+    }
+
+    .navbar nav > details > a:hover {
+        background: #292929;
+        color: #d4b890;
+    }
+}
+body,
+body > p,
+button,
+input,
+select,
+textarea {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3,
+body > h1,
+.logo {
+    font-family: 'Montserrat', sans-serif;
+}
+
+body > h1 {
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.navbar a,
+.navbar summary {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+button {
+    font-weight: 600;
 }
