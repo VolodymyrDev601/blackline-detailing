@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlackLine Detailing</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head> 
+<body>
+        <header class="navbar">
+    <div class="logo">BLACKLINE</div>
+<button id="mobile-menu" aria-label="Меню">☰</button>
+    <nav>
+       <details>
+    <summary>Наши услуги</summary>
+    <a href="#" data-service="polishing">Полировка кузова</a>
+    <a href="#" data-service="cleaning">Химчистка салона</a>
+    <a href="#" data-service="ceramic">Керамическое покрытие</a>
+    <a href="#" data-service="film">Защитная плёнка</a>
+</details>
+
+        <a href="#" id="open-about">О нас</a>
+        <a href="#" id="open-contacts">Контакты</a>
+        <a href="#">Запись</a>
+    </nav>
+    <details class="language-switcher">
+    <summary>🌐</summary>
+    <button data-lang="uk">Українська</button>
+    <button data-lang="en">English</button>
+    <button data-lang="ru">Русский</button>
+</details>
+</header>
+    <!-- Сюда добавим меню -->
+    <h1>BlackLine Detailing</h1>
+    <p>Премиальный уход за вашим автомобилем</p>
+    <button>Записаться на детейлинг</button> 
+    <dialog id="service-modal">
+    <button id="close-modal">×</button>
+
+    <img id="service-image" src="" alt="">
+
+    <h2 id="service-title"></h2>
+
+    <p id="service-description"></p>
+
+    <p id="service-materials"></p>
+
+    <p id="service-duration"></p>
+
+    <h3 id="service-price"></h3>
+
+    <button id="service-book">Записаться</button>
+</dialog>
+<dialog id="booking-modal">
+    <button id="close-booking">×</button>
+
+    <h2>Онлайн-запись</h2>
+
+    <form id="booking-form">
+
+        <label>Ваше имя</label>
+        <input type="text" required>
+
+        <label>Номер телефона</label>
+        <input type="tel" required>
+
+        <label>Марка и модель автомобиля</label>
+        <input type="text" placeholder="BMW 5 Series" required>
+
+        <label>Выберите услугу</label>
+        <select required>
+            <option>Полировка кузова</option>
+            <option>Химчистка салона</option>
+            <option>Керамическое покрытие</option>
+            <option>Защитная плёнка</option>
+        </select>
+
+        <label>Дата записи</label>
+        <input type="date" required>
+
+        <label>Время записи</label>
+        <input type="time" required>
+
+        <label>Дополнительные пожелания</label>
+        <textarea placeholder="Комментарий"></textarea>
+
+        <button type="submit">Подтвердить запись</button>
+
+    </form>
+<div id="booking-success" hidden>
+    <div class="checkmark">✓</div>
+    <h2>Спасибо за запись!</h2>
+    <p>Демонстрационная заявка. Данные не отправлены.</p>
+</div>
+</dialog>
+<dialog id="contacts-modal">
+    <button id="close-contacts">×</button>
+
+    <h2>Наши контакты</h2>
+
+    <p>📞 Телефон: +380 (XX) 777-77-77</p>
+
+    <p>✉ Почта: info@blackline.example</p>
+
+    <p>📍 Харьков, Украина</p>
+
+    <p>🕒 Ежедневно с 09:00 до 20:00</p>
+
+    <p>Демонстрационный проект</p>
+</dialog>
+<dialog id="about-modal">
+    <button id="close-about">×</button>
+
+    <span class="about-tag">PORTFOLIO PROJECT · 2026</span>
+
+    <h2>BLACKLINE DETAILING</h2>
+
+    <p>Концепция премиального детейлинг-центра, объединяющая автомобильную эстетику и современные технологии.</p>
+
+    <h3>О проекте</h3>
+
+    <p>Сайт создан в демонстрационных целях для портфолио веб-разработчика.</p>
+
+    <div class="about-features">
+        <p>✓ HTML5, CSS3 и JavaScript</p>
+        <p>✓ Поддержка трёх языков</p>
+        <p>✓ Интерактивная онлайн-запись</p>
+        <p>✓ Индивидуальный дизайн</p>
+    </div>
+
+    <hr>
+
+    <span class="about-tag">DESIGNED & DEVELOPED BY</span>
+
+    <h2>VOLODYMYR</h2>
+
+    <p class="about-notice">Все услуги, цены и контакты являются демонстрационными. Реальные заявки не принимаются.</p>
+</dialog>
+    <script src="script.js"></script>
+</body>
+</html>

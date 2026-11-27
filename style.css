@@ -1,0 +1,660 @@
+body {
+    background-color: #111111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: left;
+}
+
+h1 {
+    color: white;
+    font-size: 64px;
+}
+
+p {
+    font-size: 20px;
+}button {
+    background-color: #ff3333;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}button:hover {
+    background-color: #cc0000;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff3333;
+}
+
+button {
+    transition: 0.3s;
+}body {
+   background-image: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)), url("car.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+body {
+    padding: 7vh 17vw;
+    box-sizing: border-box;
+}.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background: rgba(10, 10, 10, 0.9);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff3333;
+    letter-spacing: 3px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a,
+.navbar summary {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar summary:hover {
+    color: #ff3333;
+}
+
+.navbar details {
+    position: relative;
+}
+
+.navbar details a {
+    display: block;
+    padding: 12px 20px;
+    background: #181818;
+    white-space: nowrap;
+}
+
+.navbar details[open] {
+    align-self: flex-start;
+}
+
+.navbar nav > a:last-child {
+    background: #ff3333;
+    padding: 12px 25px;
+    border-radius: 8px;
+    color: white;
+}body > h1 {
+    font-family: "Segoe UI", sans-serif;
+    color: #e0e0e0;
+    margin: 0 0 0.2px;
+    letter-spacing: -1px;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+body > p {
+    font-family: "Segoe UI", sans-serif;
+    color: #cccccc;
+    margin: 0 0 12px;
+}
+
+body > button {
+    margin: 0;
+}.language-switcher {
+    position: relative;
+}
+
+.language-switcher summary {
+    font-size: 24px;
+    cursor: pointer;
+    list-style: none;
+    padding: 8px;
+}
+
+.language-switcher summary::-webkit-details-marker {
+    display: none;
+}
+
+.language-switcher[open] {
+    position: relative;
+    align-self: center;
+}
+
+.language-switcher button {
+    position: absolute;
+    right: 0;
+    width: 160px;
+    padding: 12px 20px;
+    background: #181818;
+    color: #e0e0e0;
+    border-radius: 0;
+    font-size: 15px;
+    text-align: left;
+}
+
+.language-switcher button:nth-of-type(1) {
+    top: 45px;
+}
+
+.language-switcher button:nth-of-type(2) {
+    top: 85px;
+}
+
+.language-switcher button:nth-of-type(3) {
+    top: 125px;
+}
+
+.language-switcher button:hover {
+    background: #ff3333;
+    transform: none;
+    box-shadow: none;
+}#service-modal {
+    background: #151515;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 30px;
+    width: 550px;
+    max-width: 90vw;
+    box-sizing: border-box;
+    box-shadow: 0 0 40px #000;
+    text-align: left;
+}
+
+#service-modal::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+}
+
+#service-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#service-title {
+    font-size: 30px;
+    color: white;
+}
+
+#service-modal p {
+    color: #bdbdbd;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+#service-price {
+    color: #ff3333;
+    font-size: 28px;
+}
+
+#close-modal {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #252525;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#service-book {
+    width: 100%;
+    padding: 15px;
+    background: #d71920;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+body > h1 {
+    margin-top: 25vh;
+    margin-bottom: 20px;
+    font-size: 48px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 1.3;
+    max-width: 500px;
+    color: #ffffff;
+    text-shadow: 0 3px 15px #000;
+}
+
+body > p {
+    font-size: 21px;
+    margin-bottom: 25px;
+    color: #dddddd;
+}body > h1,
+body > p,
+body > button {
+    margin-left: -9vw;
+    text-align: left;
+}
+
+body > h1 {
+    margin-top: 20vh;
+    font-size: 52px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+body > h1 {
+    background: linear-gradient(
+        135deg, #fff4df, #d4b890, #9b7950
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+}body > h1 {
+    margin-top: 4vh;
+}
+body > h1,
+body > p,
+body > button {
+    margin-left: -0.01vw;
+}#booking-modal {
+    background: #151515;
+    color: white;
+    border: 1px solid #d4b890;
+    border-radius: 18px;
+    padding: 30px;
+    width: 450px;
+    max-width: 90vw;
+    max-height: 85vh;
+    box-sizing: border-box;
+    box-shadow: 0 0 50px #000;
+    text-align: left;
+}
+
+#booking-modal::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+}
+
+#booking-modal h2 {
+    color: #d4b890;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+#booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#booking-form label {
+    color: #cccccc;
+    font-size: 14px;
+}
+
+#booking-form input,
+#booking-form select,
+#booking-form textarea {
+    background: #222222;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    color-scheme: dark;
+    outline: none;
+}
+
+#booking-form input:focus,
+#booking-form select:focus,
+#booking-form textarea:focus {
+    border-color: #d4b890;
+}
+
+#booking-form button {
+    background: #d4b890;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#booking-form button:hover {
+    background: #efdbb9;
+}
+
+#close-booking {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #252525;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    font-size: 24px;
+    cursor: pointer;
+}#booking-modal::-webkit-scrollbar {
+    width: 5px;
+}
+
+#booking-modal::-webkit-scrollbar-track {
+    background: #151515;
+    border-radius: 10px;
+}
+
+#booking-modal::-webkit-scrollbar-thumb {
+    background: #d4b890;
+    border-radius: 10px;
+}
+
+#booking-modal::-webkit-scrollbar-thumb:hover {
+    background: #efdbb9;
+}#booking-success {
+    display: none;
+    }
+    #booking-success { 
+        display: none;
+    }
+    #booking-success .checkmark {
+        width: 80px; 
+        height: 80px;
+        border: 4px solid #d4b890;
+        border-radius: 50%;
+        box-sizing: border-box;
+        position: relative;
+    }
+    #booking-success .checkmark ::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 50%; 
+        transform: translate(-50%, -50%);
+        width: 60px;
+        height: 2px;
+        background: #d4b890;
+        transform: rotate( 45deg );
+        border-radius: 2px;
+    }
+    #booking-success {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.checkmark {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    border: 2px solid #d4b890;
+    border-radius: 50%;
+    color: #d4b890;
+    font-size: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#booking-success p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+#contacts-modal {
+    background: #151515;
+    color: white;
+    border: 1px solid #d4b890;
+    border-radius: 18px;
+    padding: 35px;
+    width: 450px;
+    max-width: 90vw;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+#contacts-modal::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+}
+
+#contacts-modal h2 {
+    color: #d4b890;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+#contacts-modal p {
+    color: #dddddd;
+    font-size: 16px;
+    padding: 15px 0;
+    border-bottom: 1px solid #333;
+}
+
+#close-contacts {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #252525;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    font-size: 24px;
+    cursor: pointer;
+}
+#about-modal {
+    background: #151515;
+    color: #dddddd;
+    border: 1px solid #d4b890;
+    border-radius: 20px;
+    padding: 35px;
+    width: 550px;
+    max-width: 90vw;
+    max-height: 85vh;
+    box-sizing: border-box;
+    text-align: left;
+    line-height: 1.6;
+    scrollbar-width: thin;
+    scrollbar-color: #d4b890 #151515;
+}
+
+#about-modal::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+}
+
+#about-modal h2 {
+    color: #d4b890;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+#about-modal h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.about-tag {
+    color: #d4b890;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.about-features {
+    background: #202020;
+    border-radius: 12px;
+    padding: 15px 20px;
+    color: #d4b890;
+}
+
+#about-modal hr {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 25px 0;
+}
+
+.about-notice {
+    font-size: 12px;
+    color: #999999;
+}
+
+#close-about {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #252525;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    font-size: 24px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+
+    body {
+        padding: 110px 20px 30px;
+        margin: 0;
+        box-sizing: border-box;
+        background-position: 65% center;
+    }
+
+    body > h1 {
+        font-size: 36px;
+        letter-spacing: 2px;
+        margin-top: 8vh;
+        margin-left: 0;
+        max-width: 100%;
+    }
+
+    body > p {
+        font-size: 16px;
+        margin-left: 0;
+        max-width: 280px;
+    }
+
+    body > button {
+        margin-left: 0;
+        font-size: 14px;
+        padding: 14px 20px;
+    }
+
+    dialog {
+        max-width: 92vw !important;
+        max-height: 85vh;
+        padding: 20px !important;
+        box-sizing: border-box;
+    }
+
+    #service-image {
+        height: 170px;
+    }
+}
+#mobile-menu {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 15px 20px;
+        box-sizing: border-box;
+        justify-content: space-between;
+    }
+
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    #mobile-menu {
+        display: block;
+        background: transparent;
+        color: #d4b890;
+        font-size: 28px;
+        border: none;
+        padding: 5px;
+        cursor: pointer;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #151515;
+        padding: 25px;
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        border-bottom: 1px solid #d4b890;
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .navbar nav details a {
+        position: static;
+        display: block;
+        margin-top: 10px;
+    }
+
+    .language-switcher {
+        margin: 0;
+    }
+}
+@media (max-width: 768px) {
+
+    #mobile-menu,
+    #mobile-menu:hover {
+        background: transparent;
+        box-shadow: none;
+        transform: none;
+    }
+
+    .navbar nav.active {
+        animation: menuOpen 0.3s ease;
+    }
+
+    @keyframes menuOpen {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
